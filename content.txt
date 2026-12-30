@@ -65,10 +65,6 @@ Skills: Storage Engine Design | Crash Recovery | Compaction | Binary Search | Un
 
 Articles
 Is the Sea Swimmable? A Deep Learning Approach — articles/is-the-sea-swimmable-a-deep-learning-approach-78b5c78e7cec.html (original: https://kubilaycaglayan.medium.com/is-the-sea-swimmable-a-deep-learning-approach-78b5c78e7cec?postPublishedType=repub)
-How to Create the Simplest Friendship Model on Rails — https://medium.com/@kblycaglayan/how-to-create-the-simplest-friendship-model-on-rails-de0ab51448ec
-3 Initial Experiences at Microverse — https://medium.com/@kblycaglayan/3-initial-experience-at-microverse-20d22354be2e
-Online Learning Nowadays — https://medium.com/@kblycaglayan/online-learning-nowadays-a03cc1987833
-How To “Seed” With Ruby on Rails — https://kubilaycaglayan.medium.com/how-to-seed-with-ruby-on-rails-%EF%B8%8F-1d2dceda3e7d
 
 Site stack and dependencies named in the HTML
 HTML
