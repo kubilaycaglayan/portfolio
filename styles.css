@@ -257,11 +257,101 @@ h1 {
   padding: 18px 18px 13px;
   border: 1px solid var(--line);
   background: #25313a;
+  transition: border-color 320ms ease, box-shadow 420ms ease, background-color 220ms ease;
 }
 
 .project-card:hover {
   border-color: var(--accent);
   background: var(--panel);
+}
+
+.project-card.has-sheen-layer {
+  position: relative;
+  overflow: hidden;
+}
+
+.project-card.has-sheen-layer > :not(.project-card-sheen) {
+  position: relative;
+  z-index: 1;
+}
+
+.project-card.has-sheen-layer::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  z-index: 3;
+  pointer-events: none;
+  opacity: 0;
+  background: linear-gradient(
+    90deg,
+    transparent 4%,
+    rgba(225, 230, 231, .55) 36%,
+    rgba(168, 209, 180, .50) 64%,
+    transparent 96%
+  );
+  transition: opacity 380ms ease;
+}
+
+.project-card.is-shimmering {
+  border-color: var(--focus);
+  box-shadow:
+    0 0 30px -4px rgba(158, 187, 196, .34),
+    0 0 16px -3px rgba(168, 209, 180, .22),
+    inset 0 1px 0 rgba(225, 230, 231, .32),
+    inset 0 0 26px rgba(158, 187, 196, .08);
+}
+
+.project-card.is-shimmering::after {
+  opacity: 1;
+}
+
+.project-card-sheen {
+  position: absolute;
+  top: -12%;
+  bottom: -12%;
+  left: 0;
+  width: 42%;
+  z-index: 2;
+  pointer-events: none;
+  opacity: 0;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(189, 209, 213, .08) 18%,
+    rgba(225, 230, 231, .28) 42%,
+    rgba(255, 255, 255, .44) 50%,
+    rgba(168, 209, 180, .18) 57%,
+    transparent 66%,
+    rgba(225, 230, 231, .18) 74%,
+    rgba(225, 230, 231, .06) 82%,
+    transparent 100%
+  );
+  transform: translate3d(-125%, 0, 0) skewX(-22deg);
+  will-change: transform, opacity;
+}
+
+.project-card.is-shimmering-css .project-card-sheen {
+  animation: card-sheen-sweep 1.25s cubic-bezier(.28, .05, .22, 1) 1 forwards;
+}
+
+@keyframes card-sheen-sweep {
+  0% {
+    opacity: 0;
+    transform: translate3d(-125%, 0, 0) skewX(-22deg);
+  }
+  8% {
+    opacity: 1;
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(265%, 0, 0) skewX(-22deg);
+  }
 }
 
 .project-main {

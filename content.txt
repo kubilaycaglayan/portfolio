@@ -29,7 +29,7 @@ Say Hello! — mailto:contactkubilay@gmail.com?subject=Website%20Contact
 
 Products
 Personal MCP Server (Knowledge Base™) — https://github.com/kubilaycaglayan/knowledge-base
-Live Java/Spring Boot + OAuth2 MCP Server
+Live Java/Spring Boot + OAuth2 MCP Server with 12 typed tools
 Published in the OpenAI Marketplace — https://chatgpt.com/plugins/plugin_asdk_app_6af3667d37d481918b64280d0e3fe857
 Java | Spring Boot | Vue | Docker | WebSocket
 Skills: Full-Stack Development | REST APIs | Authentication | Real-Time Updates | Database Migrations | iOS | Model Context Protocol (MCP)
