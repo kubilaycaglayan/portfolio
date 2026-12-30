@@ -318,6 +318,16 @@ h1 {
   line-height: 1.55;
 }
 
+.project-grid p a {
+  color: var(--text);
+  text-decoration-color: var(--accent);
+  text-underline-offset: .19em;
+}
+
+.project-grid p a:hover {
+  color: var(--accent);
+}
+
 .project-footer {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;

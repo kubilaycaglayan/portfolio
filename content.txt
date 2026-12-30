@@ -28,24 +28,25 @@ Email — contactkubilay@gmail.com
 Say Hello! — mailto:contactkubilay@gmail.com?subject=Website%20Contact
 
 Products
-Wave Regression Model — https://github.com/kubilaycaglayan/wave-regression-model
-A deep-learning pipeline that processes hundreds of sea photos and trains a regression head on a pretrained EfficientNet-B0 backbone to estimate how wavy the sea is in a given photo.
+Personal MCP Server (Knowledge Base™) — https://github.com/kubilaycaglayan/knowledge-base
+Live Java/Spring Boot + OAuth2 MCP Server
+Published in the OpenAI Marketplace — https://chatgpt.com/plugins/plugin_asdk_app_6af3667d37d481918b64280d0e3fe857
+Java | Spring Boot | Vue | Docker | WebSocket
+Skills: Full-Stack Development | REST APIs | Authentication | Real-Time Updates | Database Migrations | iOS | Model Context Protocol (MCP)
+Live app — https://knowledgebase.blaqc.space
+
+Wave Regression Model (Swimmable™) — https://github.com/kubilaycaglayan/wave-regression-model
+A deep-learning pipeline that trains a regression head on a pretrained EfficientNet-B0 backbone to estimate how wavy the sea is in a given photo.
 Neural Networks | PyTorch | Lightning AI
 Skills: Computer Vision | Semantic Segmentation | Image Preprocessing | Transfer Learning | Regression | Model Evaluation | Model Fine-Tuning
-Live app (Swimmable™) — https://swimmable.blaqc.space/
+Live app — https://swimmable.blaqc.space/
 Hugging Face — https://huggingface.co/kubilaycaglayan/wave-regression
 
-Advanced RAG for Novels — https://github.com/kubilaycaglayan/advanced-rag-with-langfuse
+Advanced RAG for Novels (Millennium™) — https://github.com/kubilaycaglayan/advanced-rag-with-langfuse
 Deployed, observability-first RAG pipeline that connects subtle details across thousands of pages, optimized for the Millennium series.
 RAG | LLM | Langfuse | Python | Ollama
 Skills: RAG Pipelines | Graph RAG | BM25 | Semantic Search | Query Expansion | HyDE | Rank Fusion | Reranking | Grounded Citations | LLM Evaluation
 Live app — https://millennium.blaqc.space
-
-Personal Productivity (Knowledge Base™) — https://github.com/kubilaycaglayan/knowledge-base
-Personal productivity app that connects personal data to AI pipelines through MCP.
-Java | Spring Boot | Vue | Docker | WebSocket
-Skills: Full-Stack Development | REST APIs | Authentication | Real-Time Updates | Database Migrations | iOS | Model Context Protocol (MCP)
-Live app — https://knowledgebase.blaqc.space
 
 Remote Development Toolkit (DevBoost™) — https://github.com/kubilaycaglayan/devboost
 iOS & macOS remote-development tool for SSH port forwards, remote services, folder syncs, Docker, and AI usage.
