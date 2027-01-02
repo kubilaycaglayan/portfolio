@@ -256,7 +256,9 @@ h1 {
   height: 100%;
   padding: 18px 18px 13px;
   border: 1px solid var(--line);
+  border-radius: 6px;
   background: #25313a;
+  overflow: hidden;
   transition: border-color 320ms ease, box-shadow 420ms ease, background-color 220ms ease;
 }
 
